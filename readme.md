@@ -55,3 +55,5 @@
 > Improved temporary workspace management and automatic cleanup.
 
 > Improved overall compatibility and reliability.
+
+> Improved UX (User Experince)
